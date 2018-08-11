@@ -1,10 +1,14 @@
-Welcome to the one-way wiki!
+## Welcome to the one-way wiki!
 
-- install **composer** on your pc :
+- install **composer** on your pc : 
 https://getcomposer.org/Composer-Setup.exe
+
 _Open teminal :_
+- checkout project by using git clone 
+
 - run : composer global require "laravel/installer"
-- copy folder **vendor** to past in project.
-- copy file **.env** to past in project.
+- Make has folder **vendor** and file **.env** in project.
 - run : php artisan migrate
 - run : php artisan serve
+
+`Open browser http://localhost:8000`
